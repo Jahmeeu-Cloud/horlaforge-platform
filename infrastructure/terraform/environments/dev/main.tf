@@ -44,3 +44,11 @@ module "eks" {
     ManagedBy   = "Terraform"
   }
 }
+
+# ---------------------------------------------------------
+# HorlaForge Development - Container CI Registry
+# ---------------------------------------------------------
+
+module "ci_registry" {
+  source = "./ci-registry"
+}
